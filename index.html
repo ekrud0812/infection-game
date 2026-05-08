@@ -458,7 +458,7 @@ a:"X"
 
 {
 q:"환자가 사용한 린넨에 혈액이 묻은 경우 기타세탁물에 해당한다",
-a:"O"
+a:"X"
 },
 
 {
@@ -612,8 +612,8 @@ a:"X"
 },
 
 {
-q:"수액세트는 정해진 교체 주기에 따라 교체해야한다",
-a:"O"
+q:"마스크, 수술포 등 일회용 제품도 세탁이 가능하다",
+a:"X"
 },
 
 {
@@ -715,7 +715,7 @@ const totalQuestions=questions.length;
 function sendScore(){
 
 fetch(
-"https://script.google.com/macros/s/AKfycbzNZU25Bp-UrWO5qAWYuTZ2rvo5fzIMWulRN0nKPeBUt0Qz0fPQ6LvvXoil09O88wdsEA/exec",
+"https://script.google.com/macros/s/AKfycbwTYmCfMGm0i6dkaz_C5JDhGQ687pbhgOpKOwRsPcQg8YDgmWpF_lC0KO1SuyRgw8qU8g/exec",
 {
 
 method:"POST",
@@ -777,7 +777,7 @@ return;
 }
 
 fetch(
-"https://script.google.com/macros/s/AKfycbxd35RO4H9bF13szUkXiuAM0vwjKEl9y3TEY31Ou6Zes8IfGlerpKL4mHB0HC8GDYtbxg/exec?phone="+phone
+"https://script.google.com/macros/s/AKfycbwTYmCfMGm0i6dkaz_C5JDhGQ687pbhgOpKOwRsPcQg8YDgmWpF_lC0KO1SuyRgw8qU8g/exec?phone="+phone
 )
 
 .then(res=>res.text())
